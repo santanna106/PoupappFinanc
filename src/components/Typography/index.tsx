@@ -15,10 +15,19 @@ interface TypographyProps {
     variant: Variant;
 }
 
-function Typography({ children, variant = "body" }: TypographyProps) {
+function Typography({ children, variant  }: TypographyProps) {
 
     const Component = TAGS[variant];
-    const variantClass = styles[variant] 
+
+    console.log(JSON.stringify(styles,null,2))
+
+
+    console.log('variantVAL: ',variant)
+
+    const variantClass = styles[variant]
+
+  
+    console.log('variantClass> ',variantClass)
 
     return (
         <Component className={variantClass}>
